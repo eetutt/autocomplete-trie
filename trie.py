@@ -1,6 +1,15 @@
 from collections import defaultdict
 import heapq
 
+"""
+Osat kommenteista ovat Google AI:n tekemiä, koska ne selitykset ovat tulleet,
+kun olen hakenut hakenut tuloksia.
+
+Tämän tiedoston pohja on lainaus seuraavan sivuston koodista. Esim. TrieNode & Trie
+https://www.geeksforgeeks.org/dsa/auto-complete-feature-using-trie/
+"""
+
+
 class TrieNode:
     """
     A node in the prefix tree.
@@ -64,10 +73,8 @@ class Trie:
         """
         Return the top-k most frequent words starting with prefix.
 
-        We explore the subtree under the prefix node and maintain a
-        small heap containing the k best candidates. This avoids
-        storing every possible completion in memory when the subtree
-        is large.
+        Explore the subtree under the prefix node and maintain a
+        small heap containing the k best candidates.
         """
         start_node = self._find_prefix_node(prefix)
 

@@ -21,7 +21,7 @@ def build_trie(dataset_path):
 
 
 def run_cli(trie):
-    #Simple interactive interface for testing autocomplete.
+    #Interactive interface for testing autocomplete.
     print("Autocomplete engine ready.")
     print("Type a prefix (or 'exit'):\n")
 
